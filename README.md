@@ -4,7 +4,7 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| A reader | [Open the free edition](https://potify-first-cycle.wile-e-coyot.chatgpt.site/#edition) | Read the opening and return to a passage. |
+| A reader | [Read Book I](BOOK-I.md) · [Free edition and soundtrack](https://potify-first-cycle.wile-e-coyot.chatgpt.site/#edition) · [Save the offline HTML reader](https://github.com/jonathanbabec5-hash/potify-chronicles/raw/refs/heads/main/public/book.html) | Bookmark [Chapter II — The First Seed](BOOK-I.md#chapter-ii). In the offline reader its bookmark is `#chapter-2`. |
 | A developer | [Inspect the Book I source](src/chronicle.ts) | Follow the canonical paragraph order and section identifiers. |
 | A contributor | [Review the reader test](tests/book.test.mjs) | Check that section anchors lead to the intended text. |
 
