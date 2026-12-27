@@ -7,8 +7,13 @@
 | A reader | [Read Book I](BOOK-I.md) · [Free edition and soundtrack](https://potify-first-cycle.wile-e-coyot.chatgpt.site/#edition) · [Save the offline HTML reader](https://github.com/jonathanbabec5-hash/potify-chronicles/raw/refs/heads/main/public/book.html) | Bookmark [Chapter II — The First Seed](BOOK-I.md#chapter-ii). In the offline reader its bookmark is `#chapter-2`. |
 | A developer | [Inspect the Book I source](src/chronicle.ts) | Follow the canonical paragraph order and section identifiers. |
 | A contributor | [Review the reader test](tests/book.test.mjs) | Check that section anchors lead to the intended text. |
+| An editor | [Master Reading Order](docs/MASTER-READING-ORDER.md) · [Canon Recovery Ledger](docs/CANON-RECOVERY-LEDGER.md) | Keep confirmed canon separate from unresolved titles and manuscripts. |
 
 [Complete repository directory tree](docs/DIRECTORY.md)
+
+## The Chronicles canon
+
+Book I, **The First Cycle**, is the confirmed public entry point. The broader ten-book branching architecture is being recovered from approved source material. The master reading-order document distinguishes verified information from unresolved titles, branch placements, and release dates. Do not infer later-book canon from promotional titles or assistant summaries.
 
 ## A bookmark that still points to the same paragraph
 
@@ -28,7 +33,7 @@ Use Node.js 24 for the included checks. Use Python 3 for the local static previe
 python3 -m http.server 8000 --bind 127.0.0.1 --directory public
 ```
 
-Read the opening pages. Open http://127.0.0.1:8000/ in a browser. 
+Read the opening pages. Open http://127.0.0.1:8000/ in a browser.
 
 ### Developer entry points
 
@@ -45,8 +50,8 @@ node --test tests/book.test.mjs
 
 ### Release scope
 
-The public Book I website text, including Chapters I–V, is included. Unreleased Book II and private branching manuscripts remain outside the edition. potify-first-cycle at `7bc29685d6decd1f3d1bbbb0216f837bc7701a51`. Verbatim public reading article from the First Cycle edition, with outbound reading links adapted. Authenticated potify-website main b40b28683e548a04619f1e018814dd91aec1256d provided the original Chronicle sections and reader component. The offline book is derived from those exact sections.
+The public Book I website text, including Chapters I–V, is included. Unreleased Book II and private branching manuscripts remain outside the edition. The ten-book architecture and private branches are documented as unresolved planning material, not manuscript canon.
 
-[Technical whitepaper](docs/WHITEPAPER.md) · [Marketing and sales plan](docs/MARKETING.md) · [Dated developer log](docs/BUILD-LOG.md)
+[Master reading order](docs/MASTER-READING-ORDER.md) · [Canon recovery ledger](docs/CANON-RECOVERY-LEDGER.md) · [Technical whitepaper](docs/WHITEPAPER.md) · [Marketing and sales plan](docs/MARKETING.md) · [Dated developer log](docs/BUILD-LOG.md)
 
 Existing asset and code terms remain applicable. Public access to a recording, illustration, brand or manuscript does not itself grant commercial reuse rights.
