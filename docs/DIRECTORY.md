@@ -4,8 +4,10 @@
 potify-chronicles/
 ├── docs/
 │   ├── BUILD-LOG.md
+│   ├── CANON-RECOVERY-LEDGER.md
 │   ├── DIRECTORY.md
 │   ├── MARKETING.md
+│   ├── MASTER-READING-ORDER.md
 │   ├── WHITEPAPER.md
 │   └── source.json
 ├── public/
